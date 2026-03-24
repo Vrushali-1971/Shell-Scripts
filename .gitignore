@@ -1,0 +1,19 @@
+# Log files
+ 
+ *.log
+ *.gz
+
+# Backup files
+
+*.tar.gz
+*.bak
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Temp files
+
+*.tmp
+*.swp
