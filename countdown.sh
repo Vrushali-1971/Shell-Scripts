@@ -5,7 +5,7 @@ if ! [[ "$number" =~ ^-?[0-9]+$ ]]; then
         exit 1
 fi
 if [ "$number" -lt 0 ]; then
-	echo "Please enter number greater than or equal to zero"
+	echo "Please enter a number greater than or equal to zero"
 	exit 1
 fi
 first=1
